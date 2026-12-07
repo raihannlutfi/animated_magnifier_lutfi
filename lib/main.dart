@@ -1,16 +1,23 @@
 import 'package:flutter/material.dart';
-
+import 'animated_magnifier.dart';
 void main() {
-  runApp(const MainApp());
+runApp(const MyApp());
 }
-
-class MainApp extends StatelessWidget {
-  const MainApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return const MaterialApp(
-      home: Scaffold(body: Center(child: Text('Hello World!'))),
-    );
-  }
+class MyApp extends StatelessWidget {
+const MyApp({super.key});
+@override
+Widget build(BuildContext context) {
+return MaterialApp(
+debugShowCheckedModeBanner: false,
+home: Scaffold(
+appBar: AppBar(
+title: const Text('Animation Controller'),
+backgroundColor: Colors.blue[100],
+),
+body: const Center(
+child: AnimatedMagnifier(),
+),
+),
+);
+}
 }
